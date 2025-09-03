@@ -3,7 +3,7 @@ package model;
 import model.constants.Colour;
 import model.constants.Discount;
 
-public class Apple extends Food implements Discountable {
+public class Apple extends Food {
     private final String colour;
 
     public Apple(int amount, double price, String colour) {
@@ -16,7 +16,7 @@ public class Apple extends Food implements Discountable {
     //метод для получения скидки, если яблоки красные
     @Override
     public double getDiscount() {
-        if (colour.equals(Colour.red)) {
+        if (colour.equals(Colour.RED)) {
             return Discount.discountRed;
         } else {
             return 0;

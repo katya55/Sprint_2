@@ -7,8 +7,8 @@ import service.ShoppingCart;
 public class Main {
     public static void main(String[] args) {
         Food[] food = {
-                new Apple(10, 50, Colour.red),
-                new Apple(8, 60, Colour.green),
+                new Apple(10, 50, Colour.RED),
+                new Apple(8, 60, Colour.GREEN),
                 new Meat(5, 100)
         };
         ShoppingCart shoppingCart = new ShoppingCart(food);
